@@ -15,7 +15,7 @@ local Workspace = game:GetService("Workspace")
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
 --local ServerGlobalValues = require(ServerScriptService.Source.ServerModules.Top.ServerGlobalValues)
-local UnitManagerService = require(ServerScriptService.Source.ServerModules.General.UnitManagerService)
+--local UnitManagerService = require(ServerScriptService.Source.ServerModules.General.UnitManagerService)
 
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 -- Constants
@@ -63,7 +63,7 @@ end
 -- Public API
 ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
 
-function CharacterService:SetupCharacter(Player: Player, SpawnHere: CFrame?)
+function CharacterService.SetupCharacter(Player: Player, SpawnHere: CFrame?)
     task.spawn(function()
         while Player.Character == nil do task.wait() end
 
@@ -86,7 +86,7 @@ function CharacterService:SetupCharacter(Player: Player, SpawnHere: CFrame?)
 
         task.delay(0.25, function()
             --if not ServerGlobalValues.InLevel then return end
-            UnitManagerService:AddUnit(Player)
+            --UnitManagerService:AddUnit(Player)
         end)
 
         --[[for _, Sound in pairs(Assets.Misc.CharacterSounds:GetChildren()) do
@@ -99,7 +99,7 @@ function CharacterService:SetupCharacter(Player: Player, SpawnHere: CFrame?)
 end
 
 -- Plainly adds or subtracts to a units attribute; e.g. players passively gaining health over time.
-function CharacterService:IncrementAttribute(Source: Player | Model | string, Receiver: Player | Model, Amount: number)
+function CharacterService.IncrementAttribute(Source: Player | Model | string, Receiver: Player | Model, Amount: number)
     if not Source or not Receiver or not Amount then return end
 
     local ReceiverModel = Receiver

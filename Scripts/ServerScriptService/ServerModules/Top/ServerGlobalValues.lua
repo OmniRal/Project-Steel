@@ -20,11 +20,11 @@ local List_4 = ServerGlobalValues.PlayerTestList
 
 --------------------------------------------------------------------------------------------
 
-ServerGlobalValues["CleanupAssetDump"] = true
+ServerGlobalValues["InLevel"] = false -- Check if the current server is a lobby or a level
+ServerGlobalValues["LevelBasedGame"] = false -- Set to TRUE if the game is like Mario Wonder; players play individual levels, sending players to a new server
+ServerGlobalValues["AllowLevelRespawning"] = false -- Applies only if LevelBasedGame is TRUE
 
-ServerGlobalValues["NPCs_StandStill"] = false -- If TRUE, NPCs won't move around anywhere
-ServerGlobalValues["NPCs_TestMode"] = false -- When true, NPCs will reposition themselves to their original position after a push
--- (If this is TRUE, StandStill will automatically be true, too)
+ServerGlobalValues["CleanupAssetDump"] = true
 
 --------------------------------------------------------------------------------------------
 

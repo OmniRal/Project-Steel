@@ -253,15 +253,15 @@ function RagdollService.SetRagdoll(Model: Model, ThisCollisionGroup: string?)
 end
 
 function RagdollService.PlayerAdded(Player: Player)
-    if not Player then return end
+    --[[if not Player then return end
 
     Player.CharacterAdded:Connect(function()
         RagdollService.SetRagdoll(Player.Character :: Model)
-    end)
+    end)]]
 end
 
 function RagdollService:Init()
-    Remotes.Server:CreateToServer("ToggleRagdoll", {"boolean"}, "Reliable", function(Player: Player, Toggle: boolean?)
+    --[[Remotes.Server:CreateToServer("ToggleRagdoll", {"boolean"}, "Reliable", function(Player: Player, Toggle: boolean?)
         if not Player then return end
         if not Player.Character then return end
         local NewToggle = Toggle
@@ -269,7 +269,7 @@ function RagdollService:Init()
             NewToggle = not Player.Character:GetAttribute("Ragdoll")
         end
         Player.Character:SetAttribute("Ragdoll", NewToggle)
-    end)
+    end)]]
 end
 
 function RagdollService:Deferred()

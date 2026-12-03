@@ -97,7 +97,7 @@ function LightingController:Init()
 	LoadLightingSettings()
 	
 	task.delay(3, function()
-		LightingController.Set(SavedLightingSettings["TheGrid"], 1)
+		--LightingController.Set(SavedLightingSettings["TheGrid"], 1)
 	end)
 end
 

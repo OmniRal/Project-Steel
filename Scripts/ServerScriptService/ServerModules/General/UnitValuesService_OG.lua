@@ -661,7 +661,7 @@ function UnitValuesService:Remove(Unit: Player | Model)
 end
 
 function UnitValuesService:Init()
-    TestButtons()
+    --[[TestButtons()
 
     Remotes.Server:CreateToServer("SetHidden", {"boolean"}, "Reliable", function(Player: Player, Set: boolean)
         if not Player then return end
@@ -669,11 +669,11 @@ function UnitValuesService:Init()
         if not AllValues[Player].Folder then return end
         if not AllValues[Player].Folder:FindFirstChild("Current") then return end
         AllValues[Player].Folder.Current.Hidden.Value = Set
-    end)
+    end)]]
 end
 
 function UnitValuesService.PlayerAdded(Player: Player)
-    UnitValuesService:New(Player)
+    --UnitValuesService:New(Player)
 end
 
 return UnitValuesService

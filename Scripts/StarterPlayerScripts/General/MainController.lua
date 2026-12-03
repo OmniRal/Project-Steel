@@ -149,7 +149,7 @@ function MainController.SetCharacter()
             PlayerInfo.Dead = true
             CharacterSetup = false
             Camera.CameraSubject = PlayerInfo.Root
-            RagdollService:ToggleRagdoll(true)
+            --RagdollService:ToggleRagdoll(true)
         end
     end)
 
@@ -182,12 +182,6 @@ function MainController.SetCharacter()
     CameraController.SetCharacter()
     MainUIController.SetCharacter()
     --AnimationController.LoadAnimations(LocalPlayer.Character, "PushAnimations", PushAnimationsList)
-
-    PlayerInfo.UnitValues = LocalPlayer.Character:WaitForChild("UnitValues")
-
-    PlayerInfo.UnitValues.States:GetAttributeChangedSignal("Stunned"):Connect(function()
-        
-    end)
 
     print("Main - Setting character complete.")
 end
