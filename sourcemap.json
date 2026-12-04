@@ -2422,6 +2422,14 @@
 											]
 										},
 										{
+											"name": "HovercraftService",
+											"className": "ModuleScript",
+											"children": [],
+											"filePaths": [
+												"Scripts/ServerScriptService/ServerModules/General/HovercraftService.lua"
+											]
+										},
+										{
 											"name": "ProjectileService",
 											"className": "ModuleScript",
 											"children": [],
