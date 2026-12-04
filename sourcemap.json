@@ -273,6 +273,14 @@
 									"filePaths": [
 										"Scripts/ReplicatedStorage/ClientModules/UI"
 									]
+								},
+								{
+									"name": "HovercraftController",
+									"className": "ModuleScript",
+									"children": [],
+									"filePaths": [
+										"Scripts/ReplicatedStorage/ClientModules/HovercraftController.lua"
+									]
 								}
 							],
 							"filePaths": [
